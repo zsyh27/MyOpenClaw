@@ -1,0 +1,37 @@
+{
+  "version": "1.0",
+  "knowledgeBase": {
+    "enabled": true,
+    "path": ".trae/knowledge",
+    "files": [
+      "01-overview.md",
+      "02-architecture.md",
+      "03-cli-reference.md",
+      "04-channels.md",
+      "05-providers.md",
+      "06-tools.md",
+      "07-agent.md",
+      "08-gateway.md",
+      "09-troubleshooting.md",
+      "10-best-practices.md"
+    ],
+    "mandatory": true,
+    "description": "OpenClaw 项目知识库 - 所有开发操作必须参考此知识库"
+  },
+  "rules": {
+    "autoValidation": true,
+    "validationTriggers": [
+      "before_code_change",
+      "before_commit",
+      "before_gateway_start",
+      "before_channel_connect",
+      "before_model_call"
+    ],
+    "enforcementLevel": "strict"
+  },
+  "projectInfo": {
+    "name": "OpenClaw",
+    "description": "开源个人 AI 助手",
+    "documentationUrl": "https://openclawcn.com/docs/"
+  }
+}
